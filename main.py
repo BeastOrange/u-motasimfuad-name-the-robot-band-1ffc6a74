@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 
 ENTRY_LINE: str = (
-    'The Factory Resets — hit song: "Who Are You People and Why Am I Holding a Bass?"'
+    'The Factory Resets — hit song: "Please Accept the Terms of Service to Hear the Bass Drop"'
 )
 
 
